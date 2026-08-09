@@ -1,0 +1,70 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    align-items: center;
+    margin: 0;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+#title {
+    font-size: 3em;
+    margin-top: 20px;
+    color: #000000;
+}
+#choise {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+.choises{
+    width: 100px;
+    font-size: 3.5em;
+    height: 100px;
+    margin: 0 20px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    border-radius: 50%;
+    background-color: #41b8d8;
+}
+
+.choises:hover {
+    background-color: #000000;
+    transform: scale(1.2);
+}
+
+#foot{
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+}
+
+#player-choise, #computer-choise {
+    font-size: 2.5em;
+}
+#result {
+    font-size: 2.5em;
+    margin-top: 10px;
+}
+
+#score {
+    font-size: 2em;
+    margin-top: 10px;
+}
+
+.greentext, #player-score{
+    color: rgb(23, 229, 23);
+}
+
+.redtext, #computer-score{
+    color: rgb(237, 0, 0);
+}
+
+.score{
+    font-size: 1.5em;
+
+}
